@@ -1,13 +1,20 @@
-# Cellular Effects of Cholera Toxin on Intestinal Epithelial Cells
+# Cellular Effects of Cholera Toxin on Intestinal Epithelial Cells - Master 1 SNV
 
 ## Objective
-Investigate molecular and transcriptomic features associated with cholera toxin exposure in intestinal epithelial cells using reproducible open-source Python tools.
+Learn to publish, document, and update a scientific project on GitHub while investigating molecular and transcriptomic responses of intestinal epithelial cells to *Vibrio cholerae* cholera toxin using reproducible Python tools.
 
-## Project Structure
-- `data/`: Reference biological files (`FASTA`, `JSON`, `PDB`) and expression matrix (`CSV`).
-- `scripts/run_project.py`: Automated end-to-end analysis and visualization script.
-- `results/deg_results.csv`: Differential expression statistics (`log2FC`, `p_value`, `adj_p_value`).
-- `figures/`: Volcano plot, clustered heatmap, and expression distribution (`PNG`).
-- `docs/report.md`: Summary report distinguishing public reference data from simulated data.
+## Data
+The project combines public biological reference records (human *CFTR* transcript `NM_000492.4` from NCBI, cholera toxin subunit A `P01555` from UniProt, and structure `1XTC` from RCSB PDB) with a simulated gene expression dataset (`data/epithelial_expression.csv`) modeling control vs. cholera toxin exposure.
 
-## Execution
+## Organisation
+- `data/` : reference biological files (`FASTA`, `JSON`, `PDB`) and gene expression matrix (`CSV`)
+- `scripts/` : automated Python analysis and visualization script (`run_project.py`)
+- `results/` : differential expression statistics (`deg_results.csv`)
+- `figures/` : generated plots (`volcano_plot.png`, `heatmap_top20.png`, `expression_distribution.png`)
+- `docs/` : practical-session report (`report.md`)
+
+## Authors
+Speciality:Pharmacotoxicology.
+
+## Note
+The gene expression dataset is simulated and intended for teaching and workflow demonstration purposes only; reference sequence, protein, and structure files come from public biological databases.
