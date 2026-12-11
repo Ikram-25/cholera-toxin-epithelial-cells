@@ -14,7 +14,7 @@ The project combines public biological reference records (human *CFTR* transcrip
 - `docs/` : practical-session report (`report.md`)
 
 ## Authors
-Speciality:Pharmacotoxicology.
+Speciality: Pharmacotoxicology.
 
 ## Note
 The gene expression dataset is simulated and intended for teaching and workflow demonstration purposes only; reference sequence, protein, and structure files come from public biological databases.
